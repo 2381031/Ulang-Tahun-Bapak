@@ -1,0 +1,12 @@
+{
+  "name": "selamat-ulang-tahun-bapak",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd client && npm run build && cd ../server && npm run build && node dist/main.js",
+    "build": "cd client && npm run build",
+    "start": "cd server && node dist/main.js",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "vercel:dev": "vercel dev"
+  }
+}
