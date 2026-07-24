@@ -20,11 +20,9 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ data }) => {
           initial={{ scale: 1.4 }}
           animate={{ scale: 1.25 }}
           transition={{ duration: 12, repeat: Infinity, repeatType: 'reverse', ease: 'easeInOut' }}
-          className="w-full h-full object-cover object-center filter brightness-90 contrast-105"
+          className="w-full h-full object-contain object-center bg-black"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-[#0B0B0B]/60 to-transparent z-10" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B0B0B] via-[#0B0B0B]/80 md:via-[#0B0B0B]/40 to-transparent z-10" />
-        <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-[#0B0B0B] to-transparent z-10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0B] via-[#0B0B0B]/30 to-transparent z-10" />
       </div>
 
       <div className="relative z-20 w-full max-w-7xl mx-auto px-4 md:px-8 pb-8 md:pb-14">

@@ -25,11 +25,11 @@ export const KenanganPage: React.FC = () => {
             onClick={() => setActivePhoto(photo)}
             className="group relative rounded-3xl bg-[#151515] border border-white/10 hover:border-[#C8102E] overflow-hidden transition-all duration-300 hover:scale-[1.02] cursor-pointer shadow-xl"
           >
-            <div className="relative h-64 w-full overflow-hidden bg-black">
+            <div className="relative w-full bg-black">
               <img
                 src={photo.imageUrl}
                 alt={photo.title}
-                className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500"
+                className="w-full object-contain max-h-[500px] group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#151515] via-transparent to-transparent opacity-80" />
               <div className="absolute top-3 right-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 text-white text-xs font-bold border border-white/10">
@@ -54,8 +54,8 @@ export const KenanganPage: React.FC = () => {
             >
               <X className="w-5 h-5" />
             </button>
-            <div className="relative h-64 sm:h-80 md:h-96 w-full bg-black flex-shrink-0">
-              <img src={activePhoto.imageUrl} alt={activePhoto.title} className="w-full h-full object-contain object-center" />
+            <div className="relative w-full bg-black flex items-center justify-center">
+              <img src={activePhoto.imageUrl} alt={activePhoto.title} className="w-full max-h-[70vh] object-contain object-center" />
             </div>
             <div className="p-5 sm:p-6 space-y-3 overflow-y-auto">
               <div className="flex items-center text-xs text-[#B3B3B3]">
